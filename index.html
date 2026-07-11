@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do Tempo - Aniversário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CONTAINER DOS BALÕES (Eles sobem por trás de tudo quando ativos) -->
+    <div id="conteiner-baloes"></div>
+
+    <!-- TELA 1: COFRE IMPERIAL -->
+    <section id="tela-senha" class="tela visivel">
+        <div class="painel-controle">
+            <div class="capacete-stormtrooper">
+                <div class="visor-negro"></div>
+                <div class="detalhe-respirador"></div>
+            </div>
+            <h1>HEY TYLER!</h1>
+            <p>Warning: This area of ​​hyperspace is protected by Stormtroopers. Enter the correct holocron frequency to decode the surprise:</p>
+            
+            <div class="grupo-input">
+                <input type="password" id="campo-senha" placeholder="••••">
+                <button id="btn-entrar">UNLOCK</button>
+            </div>
+            <p id="erro-senha" class="mensagem-erro oculto"> Access denied. May the Force be with you! 🐾</p>
+        </div>
+    </section>
+
+    <!-- TELA 2: MURAL DE FESTA DOS DOGUINHOS -->
+    <section id="tela-aniversario" class="tela oculto">
+        <div class="mural-festivo">
+            <header class="topo-mural">
+                <span class="badge-festa">🐾Some things that remind me of you... 🐾</span>
+                
+            </header>
+
+            <div class="galeria-fotos">
+                <div class="foto-polaroid">
+                    <img src="./marvin-zettl-lfEBNxnIceM-unsplash.jpg" alt="Dog 1">
+                    <h1>ELVIS</h1>
+                </div>
+                <div class="foto-polaroid">
+                    <img src="./gotdaflow-P8_RmeffU-w-unsplash.jpg" alt="Dog 2">
+                    <h1>DOGS</h1>
+                </div>
+                <div class="foto-polaroid">
+                    <img src="./agnieszka-stankiewicz-c0VRNWVEjOA-unsplash.jpg" alt="Dog 3">
+                    <h1>STAR WARS</h1>
+
+                </div>
+                <div class="foto-polaroid">
+                    <img src="./CERVEJA GUINNES.jpg" alt="Dog 4">   
+                    <h1>BEER</h1>
+                </div>    
+            </div>
+
+            <div class="centro-acoes">
+                <button id="btn-surpresa" class="btn-radial">SECURE LONG-DISTANCE TRANSMISSION:</button>
+            </div>
+
+            <div id="mensagem-surpresa" class="caixa-capsula oculto">
+                <h1>HI TYLER!</h1>
+                <p>No matter how many parsecs or miles separate us right now, whenever I think of you, my heart shakes like Elvis doing the Jailhouse Rock! I wish I could be there to put down my blaster, share a cold beer with you, and watch you play with the puppies hehe.. I tried to shoot a birthday confetti blaster your way, but as a Stormtrooper, I missed the shot... as always!(My nerd side :p) Happy Birthday Tyler, and enjoy this new journey! Thanks for being you 🌌🎸🍺🐾</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁUDIO NATIVO: Roda sem travar no computador -->
+    <audio id="musica-fundo" loop>
+        <source src="./bensound-newfrontier.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
